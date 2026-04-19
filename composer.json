@@ -1,0 +1,22 @@
+{
+    "name": "nielslange/wp-cli-link-checker",
+    "description": "WP-CLI command to validate internal links in post content against published content on this site (Polylang-aware).",
+    "type": "wp-cli-package",
+    "homepage": "https://github.com/nielslange/wp-cli-link-checker",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Niels Lange",
+            "email": "info@nielslange.de",
+            "homepage": "https://nielslange.de"
+        }
+    ],
+    "require": {
+        "php": ">=8.0"
+    },
+    "autoload": {
+        "files": [
+            "command.php"
+        ]
+    }
+}
